@@ -6412,7 +6412,7 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.420/versions/3203",
-     "sha256": "1f9c088f37b95d80d3feebc1909a989bf2621e505a13f5353a8b8aaca36283e7"
+     "sha256": "3444df7c10c82bf5ce89708d950dfeed2392aedaa7bd4770874dfb3a620d5fc9"
     },
     {
      "from": "2015-10-25",
@@ -6421,7 +6421,7 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.420/versions/3599",
-     "sha256": "4b5c1be1a17abbc7f6545006d879042be5770cd16bbacb6677fa2f843a16700b"
+     "sha256": "87d78e2e94057965c811bbbae0d19b62d5e3f62bff965194ccabffeb2a5df401"
     },
     {
      "from": "2021-07-01",
@@ -6430,16 +6430,25 @@
      "text_as_of": null,
      "units": 16,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.420/versions/5775",
-     "sha256": "4c4c3481dbccf05584ad11accfcd1ff5e4a36a35de93e871e59e17d359f918cd"
+     "sha256": "a52cc7de374467da307715169415c223662c0f44077f6967709d26af89d9c7ba"
     },
     {
      "from": "2025-01-01",
+     "to": "2026-11-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 16,
+     "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.420/versions/6456",
+     "sha256": "c8fbe10f1acdcc1b61cf88742acf6c1924830df47e4f5fc61ba1a72eb403de8d"
+    },
+    {
+     "from": "2026-12-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 16,
+     "units": 17,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.420",
-     "sha256": "86507d066716605dd742fe828196605297f2802c450d3c903f82c0e569a35dc8"
+     "sha256": "1acc52d5bc84529226c084fbefe70b952611979dfecd7c303b80afd9eeba1583"
     }
    ]
   },

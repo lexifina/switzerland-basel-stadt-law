@@ -1,6 +1,6 @@
 # How this repository was made (Basel-Stadt)
 
-This file is written by the build on 2026-11-26, the day the source data was retrieved.
+This file is written by the build on 2026-12-01, the day the source data was retrieved.
 
 ## Sources
 
@@ -196,7 +196,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `162-200-arbeitszeitverordnung-azv` | Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | 6 | 2012-01-01 to 2026-09-01 |
 | `162-320-verordnung-betreffend-vorzeitige-pensionierung-vvp` | Verordnung betreffend vorzeitige Pensionierung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt | 3 | 2006-05-01 to 2021-01-01 |
 | `162-410-ferien-und-urlaubsverordnung-fuv` | Verordnung betreffend Ferien und Urlaub der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt | 8 | 2012-01-01 to 2024-01-01 |
-| `162-420-smuv` | Verordnung über den Schwangerschafts- und Mutterschaftsurlaub | 4 | 2011-07-10 to 2025-01-01 |
+| `162-420-smuv` | Verordnung über den Schwangerschafts- und Mutterschaftsurlaub | 5 | 2011-07-10 to 2026-12-01 |
 | `162-500` | Verordnung über den Schutz vor sexueller Belästigung am Arbeitsplatz | 1 | 2000-07-01 to 2000-07-01 |
 | `162-600-whistleblowing-verordnung` | Verordnung betreffend Meldung von Missständen | 2 | 2013-10-01 to 2015-09-13 |
 | `162-880` | Verordnung über dienstrechtliche Bestimmungen zur Einführung des Bundesgesetzes über die verdeckte Ermittlung | 1 | 2005-01-01 to 2005-01-01 |
@@ -919,21 +919,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `rie-890-800-asylvertrag` | Vertrag zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen betreffend die Aufgabenteilung im Bereich Asyl | 2 | 2017-01-01 to 2024-01-01 |
 | `rie-911-900` | Familiengartenordnung der Gemeinde Riehen | 1 | 1983-12-20 to 1983-12-20 |
 
-The build made 1863 commits:
+The build made 1864 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 376 | baseline texts where the record starts |
-| 1419 | named laws, court decisions and treaties |
+| 1420 | named laws, court decisions and treaties |
 | 6 | changes no amendment note explains, credited to the publisher |
 | 62 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 4 commits on the branch `zukunft`: laws not yet in force on 2026-11-26.
+- 4 commits on the branch `zukunft`: laws not yet in force on 2026-12-01.
 - 57 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 1599 laws in the record.
-- 3034 tags.
+- 1600 laws in the record.
+- 3036 tags.
 
 ## Dates
 
@@ -945,7 +945,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `d973c9ad1d7ba25337e66c50622e2822a608ba3ceca5998a15bf6c15f25faa03` (23491582 bytes).
+- Corpus: sha256 `4f2187ae9b0bb8147fbd6dc507fa7fc1ed75e38845be967d94b73ad97de3b4ab` (23515557 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 

@@ -1110,6 +1110,12 @@
     "rie-911-900"
    ],
    "sha256": "43e0a939ce156beb75f4039fb2cd50d99d2834b8bf4eba0373587d7a6e57a48b"
+  },
+  "95-watch-20261201-001.json": {
+   "acts": [
+    "162-420-smuv"
+   ],
+   "sha256": "0ace801d859d0979c533e5947d0be2df79e4660511b16ff1e33f150f8d83fbff"
   }
  },
  "schema": 1
