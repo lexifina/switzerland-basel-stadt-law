@@ -1,4 +1,4 @@
-Schwangerschafts- und Mutterschaftsurlaub: Verordnung | Staatspersonal: Dienstverhältnis
+Dienstverhältnis
 # Verordnung über den Schwangerschafts- und Mutterschaftsurlaub
 (SMUV)
 Vom 13. Oktober 1987
