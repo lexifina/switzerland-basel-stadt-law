@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Basel Stadt: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-30 05:50 UTC, Basel Stadt: Systematische Sammlung (www.gesetzessammlung.bs.ch): 299 Adressen gelesen; 0 hinzugefügt, 2 geändert, 0 entfernt; Änderungen gefunden; 3 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-01 05:58 UTC, Basel Stadt: Systematische Sammlung (www.gesetzessammlung.bs.ch): 407 Adressen gelesen; 0 hinzugefügt, 1 geändert, 0 entfernt; Änderungen gefunden; 2 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Basel Stadt: Systematische Sammlung (www.gesetzessammlung.bs.ch)](https://www.gesetzessammlung.bs.ch/) | `<act>/` | täglich | 2026-11-30 05:50 UTC | Änderungen gefunden | beobachtet |
+| [Basel Stadt: Systematische Sammlung (www.gesetzessammlung.bs.ch)](https://www.gesetzessammlung.bs.ch/) | `<act>/` | täglich | 2026-12-01 05:58 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 05:51](checks/2026-12.md#ch-lexwork-basel-stadt-20261201t055109z) | lexwork-basel-stadt | 407 | 0 | 1 | 0 | 2 (0) | Änderungen gefunden | [2](https://github.com/lexifina/switzerland-basel-stadt-law/compare/b1575e2ec18c...2201c2a52960) |
 | [2026-11-30 05:45](checks/2026-11.md#ch-lexwork-basel-stadt-20261130t054511z) | lexwork-basel-stadt | 299 | 0 | 2 | 0 | 3 (0) | Änderungen gefunden | — |
 | [2026-11-29 05:41](checks/2026-11.md#ch-lexwork-basel-stadt-20261129t054116z) | lexwork-basel-stadt | 292 | 0 | 1 | 0 | 5 (0) | Änderungen gefunden | — |
 | [2026-11-28 05:49](checks/2026-11.md#ch-lexwork-basel-stadt-20261128t054900z) | lexwork-basel-stadt | 379 | 0 | 1 | 0 | 5 (0) | Änderungen gefunden | — |
