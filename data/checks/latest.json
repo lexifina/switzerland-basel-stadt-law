@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:01:20Z",
+ "generated": "2026-12-02T06:34:40Z",
  "latest": {
   "lexwork-basel-stadt|switzerland/basel-stadt/acts": {
    "attempt": 1,
@@ -14,67 +14,49 @@
    },
    "census": {
     "checked": 129,
-    "current": 902,
+    "current": 903,
     "gone": 0,
     "held": 903,
     "not_at_source": 1,
-    "out_of_scope": 145,
-    "pending": 1,
+    "out_of_scope": 150,
+    "pending": 0,
     "repo": 903,
     "source_in_scope": 903
    },
-   "check_id": "ch-lexwork-basel-stadt-20261201T055109Z",
-   "commits": {
-    "count": 2,
-    "from": "b1575e2ec18ccae1a896b4d88548cb5b6fc45fe9",
-    "to": "2201c2a529609cf8b624ea45a2fcf242f585e325"
-   },
+   "check_id": "ch-lexwork-basel-stadt-20261202T054113Z",
+   "commits": null,
    "corpus": "switzerland/basel-stadt/acts",
    "error": null,
-   "finished": "2026-12-01T05:58:59Z",
+   "finished": "2026-12-02T05:47:00Z",
    "flags": [],
-   "gap": 2,
-   "note": "www.gesetzessammlung.bs.ch: index of 1049 acts (1049 in force); held 903; 0 in force and in scope not held yet, 145 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 129 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "changed",
+   "gap": 1,
+   "note": "www.gesetzessammlung.bs.ch: index of 1054 acts (1054 in force); held 903; 0 in force and in scope not held yet, 150 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 129 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "outcome": "no-change",
    "published": {
     "added": [],
-    "changed": [
-     "162.420"
-    ],
+    "changed": [],
     "removed": []
    },
-   "requests": 407,
+   "requests": 331,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "162.420"
-    ],
+    "changed": [],
     "removed": []
    },
-   "snapshot": "1049 entries, 1049 in force (www.gesetzessammlung.bs.ch)",
+   "snapshot": "1054 entries, 1054 in force (www.gesetzessammlung.bs.ch)",
    "source": "lexwork-basel-stadt",
-   "started": "2026-12-01T05:51:09Z",
+   "started": "2026-12-02T05:41:13Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "162-420-smuv"
-     ],
-     "new_acts": []
-    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
     "nothing_new": 0,
-    "parts": [
-     "95-watch-20261201-001.json"
-    ],
+    "parts": [],
     "pdf_only": 0,
-    "re_read": 1,
+    "re_read": 0,
     "unreadable": 0
    },
    "verify": {
@@ -83,15 +65,15 @@
     "held": 903,
     "method": "each act compared this check (129 of 903: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.gesetzessammlung.bs.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "60-verify-488-breadth.json": 2,
+     "60-verify-488-breadth.json": 4,
      "62-verify-488-annex-20-gesetze-1.json": 1,
-     "62-verify-488-annex-40-verordnungen-1.json": 2,
-     "62-verify-488-annex-41-verordnungen-2.json": 1
+     "62-verify-488-annex-41-verordnungen-2.json": 1,
+     "62-verify-488-annex-42-verordnungen-3.json": 5
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": true,
     "swept": 129,
-    "versions_checked": 286,
+    "versions_checked": 273,
     "versions_differ": 0
    }
   }
