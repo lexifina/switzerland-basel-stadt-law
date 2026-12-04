@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:24:29Z",
+ "generated": "2026-12-04T06:28:50Z",
  "latest": {
   "lexwork-basel-stadt|switzerland/basel-stadt/acts": {
    "attempt": 1,
@@ -18,19 +18,19 @@
     "gone": 0,
     "held": 903,
     "not_at_source": 1,
-    "out_of_scope": 154,
+    "out_of_scope": 162,
     "pending": 0,
     "repo": 903,
     "source_in_scope": 903
    },
-   "check_id": "ch-lexwork-basel-stadt-20261203T054458Z",
+   "check_id": "ch-lexwork-basel-stadt-20261204T054611Z",
    "commits": null,
    "corpus": "switzerland/basel-stadt/acts",
    "error": null,
-   "finished": "2026-12-03T05:47:36Z",
+   "finished": "2026-12-04T05:48:55Z",
    "flags": [],
-   "gap": 4,
-   "note": "www.gesetzessammlung.bs.ch: index of 1058 acts (1058 in force); held 903; 0 in force and in scope not held yet, 154 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 129 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "gap": 3,
+   "note": "www.gesetzessammlung.bs.ch: index of 1066 acts (1066 in force); held 903; 0 in force and in scope not held yet, 162 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 129 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -45,9 +45,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "1058 entries, 1058 in force (www.gesetzessammlung.bs.ch)",
+   "snapshot": "1066 entries, 1066 in force (www.gesetzessammlung.bs.ch)",
    "source": "lexwork-basel-stadt",
-   "started": "2026-12-03T05:44:58Z",
+   "started": "2026-12-04T05:46:11Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -65,15 +65,15 @@
     "held": 903,
     "method": "each act compared this check (129 of 903: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.gesetzessammlung.bs.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "60-verify-488-breadth.json": 14,
-     "62-verify-488-annex-21-gesetze-2.json": 1,
-     "62-verify-488-annex-42-verordnungen-3.json": 2,
-     "62-verify-488-annex-43-verordnungen-4.json": 6
+     "60-verify-488-breadth.json": 3,
+     "62-verify-488-annex-21-gesetze-2.json": 2,
+     "62-verify-488-annex-44-verordnungen-5.json": 7,
+     "62-verify-488-annex-45-verordnungen-6.json": 3
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": true,
     "swept": 129,
-    "versions_checked": 210,
+    "versions_checked": 256,
     "versions_differ": 0
    }
   }
