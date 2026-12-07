@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:32:03Z",
+ "generated": "2026-12-07T06:27:26Z",
  "latest": {
   "lexwork-basel-stadt|switzerland/basel-stadt/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 903,
     "source_in_scope": 903
    },
-   "check_id": "ch-lexwork-basel-stadt-20261206T055309Z",
+   "check_id": "ch-lexwork-basel-stadt-20261207T054707Z",
    "commits": null,
    "corpus": "switzerland/basel-stadt/acts",
    "error": null,
-   "finished": "2026-12-06T05:55:49Z",
+   "finished": "2026-12-07T05:49:47Z",
    "flags": [],
-   "gap": 4,
+   "gap": 1,
    "note": "www.gesetzessammlung.bs.ch: index of 1066 acts (1066 in force); held 903; 0 in force and in scope not held yet, 162 out of scope (land-use plans, concessions, directives, forms: as the builder), 1 published only as PDF; 129 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "1066 entries, 1066 in force (www.gesetzessammlung.bs.ch)",
    "source": "lexwork-basel-stadt",
-   "started": "2026-12-06T05:53:09Z",
+   "started": "2026-12-07T05:47:07Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -65,16 +65,14 @@
     "held": 903,
     "method": "each act compared this check (129 of 903: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from www.gesetzessammlung.bs.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {
-     "60-verify-488-breadth.json": 11,
-     "62-verify-488-annex-22-gesetze-3.json": 1,
-     "62-verify-488-annex-46-verordnungen-7.json": 3,
+     "60-verify-488-breadth.json": 27,
      "62-verify-488-annex-47-verordnungen-8.json": 4,
-     "63-verify-488-current-annex-952.json": 1
+     "62-verify-488-annex-48-verordnungen-9.json": 6
     },
     "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": true,
     "swept": 129,
-    "versions_checked": 219,
+    "versions_checked": 224,
     "versions_differ": 0
    }
   }
