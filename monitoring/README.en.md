@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Basel Stadt only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-08 05:52 UTC, Basel Stadt: systematic collection (www.gesetzessammlung.bs.ch): 137 addresses read; 0 added, 0 changed, 0 removed; no change; 2 not published, 0 of them with no reason.
+**Last check:** 2026-12-09 15:47 UTC, Basel Stadt: systematic collection (www.gesetzessammlung.bs.ch): 137 addresses read; 0 added, 0 changed, 0 removed; no change; 1 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Basel Stadt: systematic collection (www.gesetzessammlung.bs.ch)](https://www.gesetzessammlung.bs.ch/) | `<act>/` | daily | 2026-12-08 05:52 UTC | no change | watched |
+| [Basel Stadt: systematic collection (www.gesetzessammlung.bs.ch)](https://www.gesetzessammlung.bs.ch/) | `<act>/` | daily | 2026-12-09 15:47 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 15:44](checks/2026-12.md#ch-lexwork-basel-stadt-20261209t154444z) | lexwork-basel-stadt | 137 | 0 | 0 | 0 | 1 (0) | no change | — |
 | [2026-12-08 05:49](checks/2026-12.md#ch-lexwork-basel-stadt-20261208t054950z) | lexwork-basel-stadt | 137 | 0 | 0 | 0 | 2 (0) | no change | — |
 | [2026-12-07 05:47](checks/2026-12.md#ch-lexwork-basel-stadt-20261207t054707z) | lexwork-basel-stadt | 137 | 0 | 0 | 0 | 1 (0) | no change | — |
 | [2026-12-06 05:53](checks/2026-12.md#ch-lexwork-basel-stadt-20261206t055309z) | lexwork-basel-stadt | 137 | 0 | 0 | 0 | 4 (0) | no change | — |
