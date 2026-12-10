@@ -8,9 +8,9 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Basel Stadt: Systematische Sammlung (www.gesetzessammlung.bs.ch) · `switzerland/basel-stadt/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-09 15:47 UTC**.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-10 00:15 UTC**.
 - Vorschriften hier: 903; aktuell gegenüber der Quelle: 903; an der Quelle geändert seit der Fassung hier: 0; nicht mehr an der Quelle: 0.
 - In diesem Lesen mit der Quelle verglichen: 129 der 903 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
-- Nicht veröffentlicht: 1 (hier vorhanden, an der Quelle nicht mehr: 1); ohne Grund: 0.
+- Nicht veröffentlicht: 4 (hier vorhanden, an der Quelle nicht mehr: 1, tritt später in Kraft: 3); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
