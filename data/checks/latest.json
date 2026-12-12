@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:08:00Z",
+ "generated": "2026-12-12T15:07:52Z",
  "latest": {
   "lexwork-basel-stadt|switzerland/basel-stadt/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-basel-stadt-20261211T150625Z",
+   "check_id": "ch-lexwork-basel-stadt-20261212T150622Z",
    "commits": null,
    "corpus": "switzerland/basel-stadt/acts",
    "error": "RuntimeError: switzerland-basel-stadt-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:06:27Z",
+   "finished": "2026-12-12T15:06:24Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-basel-stadt",
-   "started": "2026-12-11T15:06:25Z",
+   "started": "2026-12-12T15:06:22Z",
    "unexplained": 0,
    "verify": null
   }
