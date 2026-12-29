@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Basel Stadt only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:24 UTC, Basel Stadt: systematic collection (www.gesetzessammlung.bs.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:06 UTC, Basel Stadt: systematic collection (www.gesetzessammlung.bs.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t150636z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:06](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t140651z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:06](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t130650z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:07](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t120737z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:06](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t110651z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:06](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t100649z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t080821z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:20](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t052019z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-basel-stadt-20261226t212435z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-basel-stadt-20261223t080915z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:19](checks/2026-12.md#ch-lexwork-basel-stadt-20261223t051953z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,9 +130,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 05:41](checks/2026-12.md#ch-lexwork-basel-stadt-20261202t054113z) | lexwork-basel-stadt | 331 | 0 | 0 | 0 | 1 (0) | no change | — |
 | [2026-12-01 05:51](checks/2026-12.md#ch-lexwork-basel-stadt-20261201t055109z) | lexwork-basel-stadt | 407 | 0 | 1 | 0 | 2 (0) | changes found | [2](https://github.com/lexifina/switzerland-basel-stadt-law/compare/b1575e2ec18c...2201c2a52960) |
 | [2026-11-30 05:45](checks/2026-11.md#ch-lexwork-basel-stadt-20261130t054511z) | lexwork-basel-stadt | 299 | 0 | 2 | 0 | 3 (0) | changes found | — |
-| [2026-11-29 05:41](checks/2026-11.md#ch-lexwork-basel-stadt-20261129t054116z) | lexwork-basel-stadt | 292 | 0 | 1 | 0 | 5 (0) | changes found | — |
-| [2026-11-28 05:49](checks/2026-11.md#ch-lexwork-basel-stadt-20261128t054900z) | lexwork-basel-stadt | 379 | 0 | 1 | 0 | 5 (0) | changes found | — |
-| [2026-11-27 05:51](checks/2026-11.md#ch-lexwork-basel-stadt-20261127t055126z) | lexwork-basel-stadt | 397 | 0 | 1 | 0 | 4 (0) | changes found | — |
 
 ## Check it yourself
 
