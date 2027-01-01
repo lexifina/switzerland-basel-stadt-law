@@ -6,7 +6,7 @@
 ## 4. Netznutzungsentgelte
 ### 4.1 Dauerhafte Netzanschlüsse
 ### 4.2 Unterbrechbare Verbraucher
-### 4.3 Blindenergieverbrauch
+### 4.3 Blindenergie
 ### 4.4 Temporäre Netzanschlüsse
 ### 4.5 Lokale Elektrizitätsgemeinschaft (LEG) und Speicher
 ## 5. Messentgelte
