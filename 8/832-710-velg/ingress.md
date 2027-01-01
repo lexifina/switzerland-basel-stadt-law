@@ -1,4 +1,4 @@
-Ergänzungsleistungen zur AHV/ IV: Verordnung | AHV und IV / Alters- und Invalidenhilfe
+Ergänzungsleistungen zur AHV/ IV / Alters- und Invalidenhilfe
 # Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung
 (VELG)
 Vom 12. Dezember 1989
