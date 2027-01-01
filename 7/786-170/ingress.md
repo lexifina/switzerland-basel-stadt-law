@@ -1,4 +1,4 @@
-Kehrichtverbrennungsanlage: Gebührentarif | Abfallbeiseitigung
+Abfallbeiseitigung
 # Gebührentarif der IWB Industrielle Werke Basel betreffend die Entgegennahme von Abfällen zur Verbrennung in der Kehrichtverwertungsanlage (KVA)
 Vom 30. März 2012
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
