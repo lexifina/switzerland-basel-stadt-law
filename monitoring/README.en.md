@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Basel Stadt only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-02 15:06 UTC, Basel Stadt: systematic collection (www.gesetzessammlung.bs.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 17:02 UTC, Basel Stadt: systematic collection (www.gesetzessammlung.bs.ch): 1205 addresses read; 2 added, 2 changed, 0 removed; changes found; 110 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Basel Stadt: systematic collection (www.gesetzessammlung.bs.ch)](https://www.gesetzessammlung.bs.ch/) | `<act>/` | daily | 2026-12-10 00:15 UTC | the check failed | watched |
+| [Basel Stadt: systematic collection (www.gesetzessammlung.bs.ch)](https://www.gesetzessammlung.bs.ch/) | `<act>/` | daily | 2027-01-02 17:02 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 16:50](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t165059z) | lexwork-basel-stadt | 1205 | 2 | 2 | 0 | 110 (0) | changes found | [6](https://github.com/lexifina/switzerland-basel-stadt-law/compare/34eb415ead2c...3b3e748c9680) |
 | [2027-01-02 15:06](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t150641z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2027-01-02 14:06](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t140645z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t130632z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |

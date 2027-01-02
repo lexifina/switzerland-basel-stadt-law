@@ -10,7 +10,9 @@ The text is in German, the canton's official language, exactly as the canton pub
 
 ## What this repository holds
 
-643 acts with 1,639 versions in force on 5 November 2026 and 5 future versions: the cantonal constitution, cantonal laws, ordinances, regulations and other standing rules in the systematic collection, added in parts. Other decrees and decisions, intercantonal agreements and repealed acts are not included yet.
+**905 acts with 2,137 dated versions, 2027-01-02.** New law is added automatically from the canton's systematic collection. [data/acts.json](data/acts.json) lists every act, including those added after the tables here were written.
+
+The cantonal constitution, laws, ordinances and regulations in force, and decrees, decisions, directives and intercantonal agreements in force, in the order of the systematic collection, added in parts. Acts the canton publishes only as PDF, and acts repealed before this record began, are not included yet.
 
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
@@ -686,4 +688,4 @@ The author of a commit is the amending act, named by its entry in the chronologi
 
 ## Limits
 
-This is not an official publication. The binding text is the one the canton publishes as binding (its chronological collection, or its systematic collection where cantonal law makes that binding). The history starts with the oldest consolidated version the collection holds for each act, which for many acts is later than the act's enactment. Only the acts listed above are included.
+This is not an official publication. The binding text is the one the canton publishes as binding (its chronological collection, or its systematic collection where cantonal law makes that binding). The history starts with the oldest consolidated version the collection holds for each act, which for many acts is later than the act's enactment. Only the acts in [data/acts.json](data/acts.json) are included.
