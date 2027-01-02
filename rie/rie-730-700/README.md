@@ -1,6 +1,6 @@
 # Ordnung über die Reinigung privater Liegenschaften bei Verschmierungen
 
-RiE 730.700 · 1 versions, from 2013-01-01 (latest in force: 2013-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiE%20730.700>
+SG RiE 730.700 · 1 versions, from 2013-01-01 (latest in force: 2013-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiE%20730.700>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

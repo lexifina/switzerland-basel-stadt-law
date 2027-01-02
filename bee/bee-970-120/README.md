@@ -1,6 +1,6 @@
 # Ordnung über das Kommunikationsnetz (K-Netz) der Gemeinde Bettingen
 
-BeE 970.120 · 1 versions, from 2002-10-01 (latest in force: 2002-10-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeE%20970.120>
+SG BeE 970.120 · 1 versions, from 2002-10-01 (latest in force: 2002-10-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeE%20970.120>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

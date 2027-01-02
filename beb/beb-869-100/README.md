@@ -1,6 +1,6 @@
 # Statut des Landpfrundhauses Riehen/Bettingen
 
-BeB 869.100 · 1 versions, from 2008-01-01 (latest in force: 2008-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeB%20869.100>
+SG BeB 869.100 · 1 versions, from 2008-01-01 (latest in force: 2008-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeB%20869.100>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

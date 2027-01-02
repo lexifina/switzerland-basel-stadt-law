@@ -18875,7 +18875,7 @@
     {
      "from": "1996-11-26",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 15,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20497.200",
@@ -18943,7 +18943,7 @@
     {
      "from": "2004-05-01",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 19,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20724.100",
@@ -19055,14 +19055,14 @@
   },
   {
    "slug": "rie-869-100",
-   "short": "RiE 869.100",
+   "short": "SG RiE 869.100",
    "title": "Statut des Landpfrundhauses Riehen/Bettingen",
    "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiE%20869.100",
    "versions": [
     {
      "from": "2008-01-01",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 18,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20869.100",
@@ -19293,14 +19293,14 @@
   },
   {
    "slug": "beb-869-100",
-   "short": "BeB 869.100",
+   "short": "SG BeB 869.100",
    "title": "Statut des Landpfrundhauses Riehen/Bettingen",
    "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeB%20869.100",
    "versions": [
     {
      "from": "2008-01-01",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 18,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeB%20869.100",
@@ -19317,7 +19317,7 @@
     {
      "from": "2023-05-01",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 7,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20111.200",
@@ -19497,14 +19497,14 @@
   },
   {
    "slug": "rie-681-300",
-   "short": "RiE 681.300",
+   "short": "SG RiE 681.300",
    "title": "Ordnung für die Benützung von Lokalitäten im Verwaltungsgebäude durch Vereine, Gesellschaften und Privatpersonen",
    "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiE%20681.300",
    "versions": [
     {
      "from": "1980-01-21",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 7,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20681.300",
@@ -19548,14 +19548,14 @@
   },
   {
    "slug": "rie-730-700",
-   "short": "RiE 730.700",
+   "short": "SG RiE 730.700",
    "title": "Ordnung über die Reinigung privater Liegenschaften bei Verschmierungen",
    "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiE%20730.700",
    "versions": [
     {
      "from": "2013-01-01",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 7,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20730.700",
@@ -19565,14 +19565,14 @@
   },
   {
    "slug": "beb-153-860",
-   "short": "BeB 153.860",
+   "short": "SG BeB 153.860",
    "title": "Ordnung über die Entschädigung für den Bürgerratspräsidenten, die Mitglieder des Bürgerrates, den Schreiber und den Kassier",
    "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeB%20153.860",
    "versions": [
     {
      "from": "1995-07-01",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 4,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeB%20153.860",
@@ -19667,14 +19667,14 @@
   },
   {
    "slug": "bee-970-120",
-   "short": "BeE 970.120",
+   "short": "SG BeE 970.120",
    "title": "Ordnung über das Kommunikationsnetz (K-Netz) der Gemeinde Bettingen",
    "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeE%20970.120",
    "versions": [
     {
      "from": "2002-10-01",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 15,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20970.120",
@@ -19684,14 +19684,14 @@
   },
   {
    "slug": "rib-869-100",
-   "short": "RiB 869.100",
+   "short": "SG RiB 869.100",
    "title": "Statut des Landpfrundhauses Riehen/Bettingen",
    "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiB%20869.100",
    "versions": [
     {
      "from": "2008-01-01",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 18,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiB%20869.100",
@@ -19956,14 +19956,14 @@
   },
   {
    "slug": "rie-332-400",
-   "short": "RiE 332.400",
+   "short": "SG RiE 332.400",
    "title": "Ordnung für das Gesundheitszentrum Riehen",
    "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiE%20332.400",
    "versions": [
     {
      "from": "2010-01-01",
      "to": null,
-     "status": "as captured",
+     "status": "in force",
      "text_as_of": null,
      "units": 7,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20332.400",
@@ -20834,12 +20834,21 @@
    "versions": [
     {
      "from": "2019-01-01",
+     "to": "2026-06-30",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 10,
+     "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.315/versions/6533",
+     "sha256": "df5723e168631baa5f590fa24d81a26d160aaa954e7a55816215cbe03ed569e0"
+    },
+    {
+     "from": "2026-07-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 10,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.315",
-     "sha256": "6cfcc649e881b0be44e270c77ba3c2b495b61bc9b59a5d289a7c88dd2064d209"
+     "sha256": "b9a0b7cd51e4e120aad9099bc9644ad472c24b5621c7818db686214ead5df6d8"
     }
    ]
   },
@@ -23397,7 +23406,7 @@
      "text_as_of": null,
      "units": 8,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.170/versions/2353",
-     "sha256": "d071487933a02c31b62379a747a51965c268e84757c5e4511b35225e3c172b2e"
+     "sha256": "0ecf86dc60abc08336dadef3d31f580209cdebcec0b573644c92d3e76394d2ce"
     },
     {
      "from": "2015-07-01",
@@ -23406,16 +23415,25 @@
      "text_as_of": null,
      "units": 8,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.170/versions/3506",
-     "sha256": "98425629c4789c3697e22f095d4ef475df66da40703e9bde08f0500348fa1c31"
+     "sha256": "23d07d4aca4dcc3613fe26c0e417645139faa86f13cb77eaa689e151cc7e5fbc"
     },
     {
      "from": "2019-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 8,
+     "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.170/versions/4574",
+     "sha256": "37a39fe33abac59b22dcd634e4e1a87e829446e0c2300fe2d4211038a4d38529"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "in force",
      "text_as_of": null,
      "units": 8,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.170",
-     "sha256": "e8b45a47fd07646927835e02a947c5386a9d749bf0cb70f9cd3367a857b752d1"
+     "sha256": "275982ace21fe45dd479010fa177428633fb16d4e76b84ba9a5b83b39d8f2a6b"
     }
    ]
   },
@@ -26410,6 +26428,49 @@
      "units": 22,
      "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20911.900",
      "sha256": "03b3f951e771e1b6b80acaef01a726e7f3a32ebcf0d73ddd428e00c3b7fed11f"
+    }
+   ]
+  },
+  {
+   "slug": "153-115-veko",
+   "short": "VEKo",
+   "title": "Verordnung betreffend die Entschädigung von Kommissionsmitgliedern",
+   "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/153.115",
+   "versions": [
+    {
+     "from": "2004-07-11",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 17,
+     "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.115/versions/3179",
+     "sha256": "b6059233e431f91cfb06e1282f651292598f5adbabecab39b1da9b52215e66d1"
+    },
+    {
+     "from": "2027-01-01",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 14,
+     "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.115",
+     "sha256": "3e9d012f4edf22f0c50fcd76275bd23f26d3675539657bcd0d5e480b1554a89b"
+    }
+   ]
+  },
+  {
+   "slug": "153-116-vekos",
+   "short": "VEKoS",
+   "title": "Verordnung betreffend die Entschädigung der Mitglieder der Baurekurs-, der Personalrekurs- und der Steuerrekurskommission sowie der Staatlichen Schlichtungsstelle für Mietstreitigkeiten und der Kantonalen Schlichtungsstelle für Diskriminierungsfragen",
+   "url": "https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/153.116",
+   "versions": [
+    {
+     "from": "2027-01-01",
+     "to": null,
+     "status": "in force",
+     "text_as_of": null,
+     "units": 7,
+     "source_url": "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.116",
+     "sha256": "7eec40085b33e0e0c3fe14bc6d1f18601bb34154bf190478789fe1eb2d09ceff"
     }
    ]
   }

@@ -1,6 +1,6 @@
 # Ordnung über die Entschädigung für den Bürgerratspräsidenten, die Mitglieder des Bürgerrates, den Schreiber und den Kassier
 
-BeB 153.860 · 1 versions, from 1995-07-01 (latest in force: 1995-07-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeB%20153.860>
+SG BeB 153.860 · 1 versions, from 1995-07-01 (latest in force: 1995-07-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/BeB%20153.860>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

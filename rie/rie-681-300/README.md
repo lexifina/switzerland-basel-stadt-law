@@ -1,6 +1,6 @@
 # Ordnung für die Benützung von Lokalitäten im Verwaltungsgebäude durch Vereine, Gesellschaften und Privatpersonen
 
-RiE 681.300 · 1 versions, from 1980-01-21 (latest in force: 1980-01-21) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiE%20681.300>
+SG RiE 681.300 · 1 versions, from 1980-01-21 (latest in force: 1980-01-21) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiE%20681.300>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |

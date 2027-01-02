@@ -1,6 +1,6 @@
 # Ordnung für das Gesundheitszentrum Riehen
 
-RiE 332.400 · 1 versions, from 2010-01-01 (latest in force: 2010-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiE%20332.400>
+SG RiE 332.400 · 1 versions, from 2010-01-01 (latest in force: 2010-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/RiE%20332.400>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
