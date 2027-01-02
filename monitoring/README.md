@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Basel Stadt: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-29 15:06 UTC, Basel Stadt: Systematische Sammlung (www.gesetzessammlung.bs.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 15:06 UTC, Basel Stadt: Systematische Sammlung (www.gesetzessammlung.bs.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,24 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:06](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t150641z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 14:06](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t140645z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t130632z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 12:08](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t120820z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t110616z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t100618z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t080735z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-basel-stadt-20270102t050018z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-basel-stadt-20270101t140806z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-basel-stadt-20270101t130707z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 12:07](checks/2027-01.md#ch-lexwork-basel-stadt-20270101t120703z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 11:07](checks/2027-01.md#ch-lexwork-basel-stadt-20270101t110702z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 10:07](checks/2027-01.md#ch-lexwork-basel-stadt-20270101t100702z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-basel-stadt-20270101t090706z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 08:07](checks/2027-01.md#ch-lexwork-basel-stadt-20270101t080703z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-basel-stadt-20270101t051923z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 11:09](checks/2026-12.md#ch-lexwork-basel-stadt-20261231t110904z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-31 05:16](checks/2026-12.md#ch-lexwork-basel-stadt-20261231t051638z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t150636z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 14:06](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t140651z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-29 13:06](checks/2026-12.md#ch-lexwork-basel-stadt-20261229t130650z) | lexwork-basel-stadt | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -126,10 +144,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-06 05:53](checks/2026-12.md#ch-lexwork-basel-stadt-20261206t055309z) | lexwork-basel-stadt | 137 | 0 | 0 | 0 | 4 (0) | keine Änderung | — |
 | [2026-12-05 05:43](checks/2026-12.md#ch-lexwork-basel-stadt-20261205t054342z) | lexwork-basel-stadt | 138 | 0 | 0 | 0 | 4 (0) | keine Änderung | — |
 | [2026-12-04 05:46](checks/2026-12.md#ch-lexwork-basel-stadt-20261204t054611z) | lexwork-basel-stadt | 137 | 0 | 0 | 0 | 3 (0) | keine Änderung | — |
-| [2026-12-03 05:44](checks/2026-12.md#ch-lexwork-basel-stadt-20261203t054458z) | lexwork-basel-stadt | 137 | 0 | 0 | 0 | 4 (0) | keine Änderung | — |
-| [2026-12-02 05:41](checks/2026-12.md#ch-lexwork-basel-stadt-20261202t054113z) | lexwork-basel-stadt | 331 | 0 | 0 | 0 | 1 (0) | keine Änderung | — |
-| [2026-12-01 05:51](checks/2026-12.md#ch-lexwork-basel-stadt-20261201t055109z) | lexwork-basel-stadt | 407 | 0 | 1 | 0 | 2 (0) | Änderungen gefunden | [2](https://github.com/lexifina/switzerland-basel-stadt-law/compare/b1575e2ec18c...2201c2a52960) |
-| [2026-11-30 05:45](checks/2026-11.md#ch-lexwork-basel-stadt-20261130t054511z) | lexwork-basel-stadt | 299 | 0 | 2 | 0 | 3 (0) | Änderungen gefunden | — |
 
 ## Selbst prüfen
 
