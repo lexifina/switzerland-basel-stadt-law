@@ -1,6 +1,6 @@
 # Staatsbeitragsgesetz
 
-StBG · 3 versions, from 1998-01-01 (latest in force: 2021-02-18) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/610.500>
+StBG · 4 versions, from 1998-01-01 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/610.500>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -16,7 +16,7 @@ StBG · 3 versions, from 1998-01-01 (latest in force: 2021-02-18) · <https://ww
 | § 9 | [art-009.md](art-009.md) | 1 | 2014-01-26 |
 | § 10 | [art-010.md](art-010.md) | 1 | 2014-01-26 |
 | § 11 | [art-011.md](art-011.md) | 1 | 2014-01-26 |
-| § 12 | [art-012.md](art-012.md) | 1 | 2014-01-26 |
+| § 12 | [art-012.md](art-012.md) | 2 | 2027-01-01 |
 | § 13 | [art-013.md](art-013.md) | 1 | 2014-01-26 |
 | § 14 | [art-014.md](art-014.md) | 1 | 2014-01-26 |
 | § 15 | [art-015.md](art-015.md) | 1 | 2014-01-26 |
@@ -30,6 +30,7 @@ StBG · 3 versions, from 1998-01-01 (latest in force: 2021-02-18) · <https://ww
 | § 23 | [art-023.md](art-023.md) | 1 | 2014-01-26 |
 | § 24 | [art-024.md](art-024.md) | 1 | 2014-01-26 |
 | § 25 | [art-025.md](art-025.md) | 1 | 2014-01-26 |
+| § 26 | [art-026.md](art-026.md) | 1 | 2027-01-01 |
 | Gliederung | [gliederung.md](gliederung.md) | 1 | 2014-01-26 |
 | Titel und Ingress | [ingress.md](ingress.md) | 2 | 2021-02-18 |
 | Schlussformel | [schluss.md](schluss.md) | 1 | 2014-01-26 |

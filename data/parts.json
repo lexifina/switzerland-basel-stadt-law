@@ -1116,6 +1116,22 @@
     "162-420-smuv"
    ],
    "sha256": "0ace801d859d0979c533e5947d0be2df79e4660511b16ff1e33f150f8d83fbff"
+  },
+  "95-watch-2027-01-02.json": {
+   "acts": [
+    "163-400",
+    "164-340",
+    "212-200-alimentenbevorschussungsverordnung-abvv",
+    "610-500-stbg",
+    "772-180-veeg",
+    "772-420",
+    "772-830",
+    "832-710-velg",
+    "869-700-bhg",
+    "952-560-parkraumbewirtschaftungsverordnung-prbv",
+    "bee-132-110"
+   ],
+   "sha256": "683643159e34a4931a24b42c301ae670cf2ffb92eba590030d141319b5b1f64c"
   }
  },
  "schema": 1

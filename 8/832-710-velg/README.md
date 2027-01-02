@@ -1,6 +1,6 @@
 # Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung
 
-VELG · 10 versions, from 2012-01-01 (latest in force: 2025-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/832.710>
+VELG · 11 versions, from 2012-01-01 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/832.710>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -13,9 +13,9 @@ VELG · 10 versions, from 2012-01-01 (latest in force: 2025-01-01) · <https://w
 | § 7 | [art-007.md](art-007.md) | 0 |  |
 | § 8 | [art-008.md](art-008.md) | 2 | 2018-05-01 |
 | § 9 | [art-009.md](art-009.md) | 0 |  |
-| § 10 | [art-010.md](art-010.md) | 2 | 2021-01-01 |
+| § 10 | [art-010.md](art-010.md) | 3 | 2027-01-01 |
 | § 11 | [art-011.md](art-011.md) | 0 |  |
-| § 12 | [art-012.md](art-012.md) | 6 | 2025-01-01 |
+| § 12 | [art-012.md](art-012.md) | 7 | 2027-01-01 |
 | § 13 | [art-013.md](art-013.md) | 0 |  |
 | § 14 | [art-014.md](art-014.md) | 1 | 2018-05-01 |
 | § 14a | [art-014a.md](art-014a.md) | 1 | 2018-05-01 |
@@ -30,4 +30,4 @@ VELG · 10 versions, from 2012-01-01 (latest in force: 2025-01-01) · <https://w
 | § 23 | [art-023.md](art-023.md) | 0 |  |
 | § 24 | [art-024.md](art-024.md) | 0 |  |
 | Gliederung | [gliederung.md](gliederung.md) | 0 |  |
-| Titel und Ingress | [ingress.md](ingress.md) | 0 |  |
+| Titel und Ingress | [ingress.md](ingress.md) | 1 | 2027-01-01 |

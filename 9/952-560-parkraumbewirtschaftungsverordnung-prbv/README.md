@@ -1,6 +1,6 @@
 # Verordnung über die Parkraumbewirtschaftung
 
-Parkraumbewirtschaftungsverordnung, PRBV · 8 versions, from 2012-08-01 (latest in force: 2025-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/952.560>
+Parkraumbewirtschaftungsverordnung, PRBV · 9 versions, from 2012-08-01 (latest in force: 2027-01-01) · <https://www.gesetzessammlung.bs.ch/app/de/texts_of_law/952.560>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -23,7 +23,7 @@ Parkraumbewirtschaftungsverordnung, PRBV · 8 versions, from 2012-08-01 (latest 
 | § 17 | [art-017.md](art-017.md) | 2 | 2025-01-01 |
 | § 18 | [art-018.md](art-018.md) | 3 | 2025-01-01 |
 | § 19 | [art-019.md](art-019.md) | 3 | 2025-01-01 |
-| § 20 | [art-020.md](art-020.md) | 3 | 2025-01-01 |
+| § 20 | [art-020.md](art-020.md) | 4 | 2027-01-01 |
 | § 21 | [art-021.md](art-021.md) | 3 | 2025-01-01 |
 | § 22 | [art-022.md](art-022.md) | 1 | 2025-01-01 |
 | § 23 | [art-023.md](art-023.md) | 1 | 2025-01-01 |
